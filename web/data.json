@@ -65,8 +65,8 @@
   ],
   "price_of_decentralization": {
     "optimal": 0.0,
-    "primal_dual": 0.03782197214960148,
-    "best_response": 0.03903852287031548
+    "primal_dual": 0.03697451225670657,
+    "best_response": 0.04507431587076773
   },
   "coexistence_noise": {
     "classical_load": [
